@@ -22,7 +22,8 @@ To design an intuitive and user-friendly UI for a smart parking system that redu
 - Profile screen  
 
 ## 🔗 Figma Prototype
-[View Figma Design](https://www.figma.com/design/FnB9jKj7DSYqwV01cFyuOa/ParkEasy?node-id=0-1)
+[View Figma Design](https://www.figma.com/design/FnB9jKj7DSYqwV01cFyuOa/ParkEasy?node-id=365-977&t=ORgII0UfmMOLq29h-1)
 
 ## 👤 Author
 **Kshitij Sali**
+
